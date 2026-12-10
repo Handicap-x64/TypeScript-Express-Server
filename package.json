@@ -2,13 +2,13 @@
   "name": "typescript-express-server",
   "version": "1.0.0",
   "description": "",
-  "homepage": "https://github.com/Handicap-x64/Event-Loop-Game#readme",
+  "homepage": "https://github.com/Handicap-x64/TypeScript-Express-Server#readme",
   "bugs": {
-    "url": "https://github.com/Handicap-x64/Event-Loop-Game/issues"
+    "url": "https://github.com/Handicap-x64/TypeScript-Express-Server/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/Handicap-x64/Event-Loop-Game.git"
+    "url": "git+ssh://git@github.com:Handicap-x64/TypeScript-Express-Server.git"
   },
   "license": "GPL-3.0-or-later",
   "author": "Handicap-x64",
